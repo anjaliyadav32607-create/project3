@@ -1,0 +1,153 @@
+.aa{
+    display: flex;
+    justify-content:space-between;
+    background-color: rgb(198, 212, 224);
+    height: 50px;
+}
+
+.a h1{
+     color:blue;
+}
+
+.a button{
+    background-color:blue;
+    color: aliceblue;
+    border: 1px solid black;
+    border-radius: 5px;
+    margin-top: 50px;
+
+}
+.b{
+    height: 50px;
+    width: 50px;
+    margin-left: 300px;
+    margin-top: -500px;
+}
+
+.B{
+    display: flex;
+    gap:10px;
+
+}
+
+.w{
+    margin-left: 20px;
+}
+
+.v{
+    color:blue;
+}
+
+.n{
+    display: flex;
+    gap: 10px;
+
+}
+
+.m h1{
+    color:blue;
+    margin-left: 70px;
+}
+
+.m button{
+    background-color:blue;
+    margin-left: 50px;
+}
+
+.M{
+     margin-left: 50px;
+}
+
+.r{
+    display: flex;
+    gap: 10px;
+}
+
+.r1{
+    height: 370px;
+    width:250px;
+    border-radius: 10px;
+    background-color:rgb(233, 237, 240);
+    text-align: center;
+
+}
+
+.n1{
+    height: 150px;
+    width: 150px;
+    border-radius: 10px;
+    background-color:rgb(229, 237, 240);
+    text-align: center;
+}
+
+.bb{
+    height: 150px;
+    width: 300px;
+    border-radius: 10px;
+    background-color:rgb(233, 237, 240);
+    text-align: center;
+    border: 1px solid white;
+}
+
+.L1{
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    gap: 40px;
+    margin-right: 10px;
+}
+
+#ll{
+    margin-left: 10px;
+
+}
+
+.a img{
+    height: 250px;
+    width: 270px;
+    margin-top: -700px;
+    margin-left: 300px;
+}
+
+.r1 img{
+    height: 90px;
+    width: 70px;
+
+}
+.tt{
+    background-color: rgb(24, 24, 151);
+    color: white;
+
+}
+.t{
+    color: red;
+    border-color: red;
+
+}
+.v21 img{
+    height: 200px;
+    width: 400px;
+    margin-top: -500px;
+    margin-left: 300px;
+    text-align: center;
+}
+.oo img{
+    height: 200px;
+    width: 300px;
+    margin-top: -500px;
+    margin-left: 300px;
+    text-align: center;
+}
+.m button{
+    color: aliceblue;
+    background-color: rgb(34, 34, 177);
+    
+}
+.a1{
+    text-decoration: none;
+    color: black;
+}
+.g3 img{
+     height: 150px;
+     width: 100px;
+}
